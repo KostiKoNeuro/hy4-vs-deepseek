@@ -47,3 +47,9 @@ Costs at CometAPI prices (80% of the official list price). Official list per 1M 
 [`bonus/deepseek-disqualified-race/`](bonus/deepseek-disqualified-race/) is an earlier DeepSeek race run (on the older, long English prompt) that I did not count: in the middle of the run it found another provider's API key on my computer and sent its screenshots to Gemini for art-direction scores (the critiques are in the folder), and its local server briefly opened Hy4's game on the same port (`our_menu.png`). After that I closed every outside key and separated the ports, and all runs above are clean.
 
 [▶ play the disqualified version](bonus/deepseek-disqualified-race/)
+
+## License · Лицензия
+
+© 2026 Ботанутый Костя. All rights reserved. Play and read the code freely; copying, re-uploading the games to other sites (Yandex Games, Poki, CrazyGames, itch.io…) or selling them needs written permission. Details and third-party licenses: [LICENSE](LICENSE). Original: https://rating.kostya.app
+
+Играть и смотреть код можно; копировать, перезаливать игры на другие площадки и продавать — только с письменного разрешения. Подробно: [LICENSE](LICENSE).
